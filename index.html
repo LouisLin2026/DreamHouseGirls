@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <title>Dream House Girls</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- SCREEN 1: HOME -->
+  <div id="screen-home" class="screen active">
+    <h1 id="title">Dream House Girls</h1>
+
+    <!-- PH-001 Hero Character Component GHG-001 -->
+    <div class="hero-character" id="home-character" aria-label="Character placeholder GHG-001">
+      <div class="char-layer char-hair"  id="home-hair"></div>
+      <div class="char-layer char-head"  id="home-head"></div>
+      <div class="char-layer char-body"  id="home-body">
+        <div class="char-layer char-top"    id="home-top"></div>
+        <div class="char-layer char-bottom" id="home-bottom"></div>
+      </div>
+    </div>
+
+    <!-- Start Button PH-006 -->
+    <button id="btn-start" class="btn" onclick="showScreen('screen-bedroom')">
+      ▶ START
+    </button>
+  </div>
+
+  <!-- SCREEN 2: BEDROOM -->
+  <div id="screen-bedroom" class="screen">
+    <div class="bedroom-layout">
+
+      <!-- PH-001 Hero Character Component GHG-001 -->
+      <div class="hero-character" id="bedroom-character" aria-label="Character placeholder GHG-001">
+        <div class="char-layer char-hair"  id="bedroom-hair"></div>
+        <div class="char-layer char-head"  id="bedroom-head"></div>
+        <div class="char-layer char-body"  id="bedroom-body">
+          <div class="char-layer char-top"    id="bedroom-top"></div>
+          <div class="char-layer char-bottom" id="bedroom-bottom"></div>
+        </div>
+      </div>
+
+      <div class="bedroom-buttons">
+        <!-- Closet Button PH-002 / PH-006 -->
+        <button class="btn" onclick="showScreen('screen-closet')">
+          👗 CLOSET
+        </button>
+
+        <!-- Back Button PH-006 -->
+        <button class="btn" onclick="showScreen('screen-home')">
+          ⬅️ BACK
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- SCREEN 3: CLOSET -->
+  <div id="screen-closet" class="screen">
+    <div class="closet-layout">
+
+      <!-- Title -->
+      <h2 class="closet-title">CLOSET</h2>
+
+      <!-- PH-003 Six Outfit Cards — 2 rows × 3 columns -->
+      <div class="closet-grid">
+        <div class="outfit-card" onclick="selectOutfit('OUTFIT_001')">OUTFIT_001</div>
+        <div class="outfit-card" onclick="selectOutfit('OUTFIT_002')">OUTFIT_002</div>
+        <div class="outfit-card" onclick="selectOutfit('OUTFIT_003')">OUTFIT_003</div>
+        <div class="outfit-card" onclick="selectOutfit('OUTFIT_004')">OUTFIT_004</div>
+        <div class="outfit-card" onclick="selectOutfit('OUTFIT_005')">OUTFIT_005</div>
+        <div class="outfit-card" onclick="selectOutfit('OUTFIT_006')">OUTFIT_006</div>
+      </div>
+
+      <!-- Back Button PH-006 -->
+      <button class="btn" onclick="showScreen('screen-bedroom')">
+        ⬅️ BACK
+      </button>
+
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
